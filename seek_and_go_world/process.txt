@@ -1,0 +1,10 @@
+$ colcon build
+$ source install/setup.bash
+$ sudo apt install ros-jazzy-slam-toolbox ros-jazzy-realsense2-description
+$ ros2 launch seek_and_go_world seek_and_go_world.launch.py
+$ ros2 launch nav2_mobile_robot slam.launch.py
+$ ros2 run seek_and_go yolov8
+$ ros2 run seek_and_go seek_and_go
+$ ros2 topic pub /object_to_seek std_msgs/msg/String "{data: 'vase'}"
+--once
+$ ros2 run rqt_image_view rqt_image_view
